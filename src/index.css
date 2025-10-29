@@ -1,0 +1,27 @@
+/* index.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #c9e4ff, #e6f3ff);
+  color: #222;
+  min-height: 100vh;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+
+
+

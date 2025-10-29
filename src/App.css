@@ -1,0 +1,129 @@
+/* ===== Base layout ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafb;
+  color: #222;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Headings ===== */
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #1a73e8;
+}
+
+p {
+  font-size: 1.1rem;
+  text-align: center;
+  color: #555;
+}
+
+/* ===== Form ===== */
+.habit-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.habit-form input,
+.habit-form select {
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.habit-form button {
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.habit-form button:hover {
+  background-color: #155cc0;
+}
+
+/* ===== Habit list ===== */
+.habit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.habit-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.habit-item:hover {
+  transform: scale(1.02);
+}
+
+.habit-item h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.habit-item small {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ===== Buttons in habit item ===== */
+.actions button {
+  margin-left: 8px;
+  padding: 7px 12px;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.actions button:first-child {
+  background-color: #22c55e;
+  color: white;
+}
+
+.actions .remove {
+  background-color: #ef4444;
+  color: white;
+}
+
+.actions button:hover {
+  opacity: 0.9;
+}
+
+/* ===== Empty text ===== */
+.empty {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #888;
+}
+
+
+
